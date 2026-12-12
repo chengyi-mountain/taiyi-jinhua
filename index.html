@@ -266,6 +266,37 @@ p{margin:0 0 1em}
 .yi-legend i{display:block;width:9px;height:9px;margin-top:.32em;justify-self:center;border-radius:50%}
 .yi-legend .lg-ring{border:1.5px solid var(--ink-3)}
 .yi-legend .lg-box{border:1.5px dashed var(--cin);border-radius:1px}
+/* ===== 四阶分步透视图 ===== */
+.walk{margin-top:clamp(24px,3vw,34px);border:1px solid var(--rule);background:var(--paper-3);padding:clamp(16px,2.6vw,28px)}
+.walk-grid{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:clamp(16px,2.4vw,28px);align-items:start}
+.walk-col{display:flex;flex-direction:column;gap:12px}
+.walk-figure{position:relative;margin:0;overflow:hidden;background:#F2EEE2;max-width:368px}
+.walk-figure img{display:block;width:100%;height:auto}
+#walkSvg{position:absolute;inset:0;width:100%;height:100%}
+.walk-hot{transition:opacity .3s ease}
+.walk-hot.dim{opacity:.18}
+.walk-breath{animation:walkBreath 4.8s ease-in-out infinite}
+@keyframes walkBreath{0%,100%{opacity:.16}50%{opacity:.5}}
+#wComet{transition:transform .8s ease;opacity:0}
+#wComet.on{opacity:1}
+#wPulse{animation:walkPulse 2.2s ease-out infinite}
+@keyframes walkPulse{0%{r:16;opacity:.7}70%{r:32;opacity:0}100%{r:32;opacity:0}}
+.walk-steps{display:grid;gap:8px}
+.walk-step{font:inherit;text-align:left;font-size:14px;letter-spacing:.04em;padding:9px 13px;border:1px solid var(--rule);background:none;color:var(--ink-3);cursor:pointer}
+.walk-step.on{background:var(--cin);border-color:var(--cin);color:#F2EBDC}
+.walk-state{font-size:18px;font-weight:600;margin:16px 0 8px;line-height:1.7}
+.walk-state b{color:var(--cin);margin-right:.4em}
+.walk-quote{font-size:14px;color:var(--ink-3);line-height:1.85;margin:0 0 14px}
+.walk-nav{display:flex;gap:10px;flex-wrap:wrap}
+.walk-nav button{font:inherit;font-size:13px;padding:7px 14px;border:1px solid var(--rule);background:none;cursor:pointer;color:var(--ink-2)}
+.walk-nav button:hover{border-color:var(--cin)}
+.walk-panel[hidden]{display:none}
+.walk-panel{border:1px solid var(--rule);background:#FBF8EE;padding:12px 14px}
+.walk-panel h3{font-size:13px;margin:0 0 6px;color:var(--ink-2);letter-spacing:.08em;font-weight:600}
+.walk-panel svg{display:block;width:100%;height:auto;position:static}
+.walk-panel p{font-size:11px;color:var(--ink-3);margin:8px 0 0;line-height:1.7}
+@media (max-width:640px){.walk-grid{grid-template-columns:1fr}.walk-figure{max-width:320px;margin:0 auto}}
+@media (prefers-reduced-motion: reduce){.walk-breath,#wPulse{animation:none}}
 .demo-panel[hidden]{display:none}
 .demo-tabs{display:flex;gap:8px;margin-top:clamp(16px,2.4vw,22px);padding-top:14px;border-top:1px solid var(--rule)}
 .demo-tab{font:inherit;font-size:13px;letter-spacing:.06em;padding:7px 15px;border:1px solid var(--rule);background:none;color:var(--ink-3);cursor:pointer}
@@ -842,6 +873,110 @@ p{margin:0 0 1em}
       <button type="button" class="demo-tab on" id="tabLid" role="tab" aria-selected="true" aria-controls="panelLid">垂帘定准</button>
       <button type="button" class="demo-tab" id="tabYi" role="tab" aria-selected="false" aria-controls="panelYi">系心缘中</button>
     </div>
+  </div>
+
+  <!-- 四阶分步透视图 -->
+  <div class="walk">
+    <p class="eyebrow" style="margin:0 0 8px">四阶 · 分步透视图</p>
+    <div class="walk-grid">
+      <div class="walk-col">
+        <figure class="walk-figure">
+          <img src="assets/walk-seated.jpg" width="900" height="1375" alt="静坐像正面，四阶落点沿面中轴分布">
+          <svg id="walkSvg" viewBox="0 0 900 1375" role="img" aria-label="四阶示意：垂帘望鼻端、系心缘中方寸域、耳郭返听鼻息、止观交替循环">
+            <defs>
+              <radialGradient id="wGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#E8C87E" stop-opacity=".85"/>
+                <stop offset="55%" stop-color="#E8C87E" stop-opacity=".25"/>
+                <stop offset="100%" stop-color="#E8C87E" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <line x1="455" y1="370" x2="455" y2="520" stroke="#403C30" stroke-width="2.4" stroke-dasharray="9 10" opacity=".55"/>
+            <g id="wComet">
+              <circle cx="0" cy="0" r="20" fill="#E8C87E" opacity=".35"/>
+              <circle cx="0" cy="0" r="7" fill="#F7F3E6"/>
+              <circle cx="0" cy="0" r="3.5" fill="#A33A2B"/>
+            </g>
+            <!-- 01 垂帘定准：眼睑部位标记，视线落到鼻端 -->
+            <g class="walk-hot" id="wHot0">
+              <circle cx="455" cy="448" r="16" fill="none" stroke="#F7F3E6" stroke-width="5" opacity=".9"/>
+              <circle cx="455" cy="448" r="11" fill="none" stroke="#2E2B20" stroke-width="2.6"/>
+              <circle cx="455" cy="448" r="6" fill="#A33A2B"/>
+              <path d="M 455 458 L 455 490" stroke="#403C30" stroke-width="2.2" opacity=".5"/>
+              <path d="M 450 485 L 455 494 L 460 485" fill="none" stroke="#403C30" stroke-width="2.2" opacity=".5"/>
+            </g>
+            <!-- 02 系心缘中：两目中间、与眼珠齐平的方寸之域，非有定着 -->
+            <g class="walk-hot" id="wHot1">
+              <circle class="walk-breath" cx="455" cy="437" r="40" fill="url(#wGlow)"/>
+              <rect x="421" y="414" width="68" height="46" rx="10" fill="#E8C87E" fill-opacity=".12" stroke="#F7F3E6" stroke-width="5" opacity=".95"/>
+              <rect x="427" y="420" width="56" height="34" rx="8" fill="none" stroke="#2E2B20" stroke-width="2.4"/>
+              <circle cx="455" cy="437" r="5.5" fill="#A33A2B"/>
+            </g>
+            <!-- 03 听息入细：鼻端为息出入处（次要标记），耳郭返听（主标记） -->
+            <g class="walk-hot" id="wHot2">
+              <circle cx="455" cy="499" r="13" fill="none" stroke="#F7F3E6" stroke-width="3.4" opacity=".6"/>
+              <circle cx="455" cy="499" r="8" fill="none" stroke="#2E2B20" stroke-width="2" opacity=".6"/>
+            </g>
+            <g class="walk-hot" id="wEar">
+              <path d="M 339 425 A 30 30 0 0 1 339 485" fill="none" stroke="#A33A2B" stroke-width="3.4" opacity=".95"/>
+              <path d="M 339 413 A 42 42 0 0 1 339 497" fill="none" stroke="#A33A2B" stroke-width="3.4" opacity=".82"/>
+              <path d="M 339 401 A 54 54 0 0 1 339 509" fill="none" stroke="#A33A2B" stroke-width="3.4" opacity=".7"/>
+              <ellipse cx="339" cy="455" rx="20" ry="28" fill="none" stroke="#F7F3E6" stroke-width="5" opacity=".9"/>
+              <ellipse cx="339" cy="455" rx="15" ry="22" fill="none" stroke="#2E2B20" stroke-width="2.6"/>
+            </g>
+            <!-- 04 止观双运：无心身定点，止↔观交替循环示意 -->
+            <g class="walk-hot" id="wHot3">
+              <circle cx="455" cy="831" r="40" fill="url(#wGlow)" opacity=".35"/>
+              <circle cx="455" cy="831" r="44" fill="none" stroke="#F7F3E6" stroke-width="3" stroke-dasharray="8 9" opacity=".9"/>
+              <path d="M 489 815 A 44 44 0 0 1 489 847" fill="none" stroke="#F7F3E6" stroke-width="2.6"/>
+              <path d="M 493 842 L 489 851 L 482 845" fill="#F7F3E6"/>
+              <path d="M 421 847 A 44 44 0 0 1 421 815" fill="none" stroke="#F7F3E6" stroke-width="2.6"/>
+              <path d="M 417 820 L 421 811 L 428 817" fill="#F7F3E6"/>
+              <text x="431" y="839" text-anchor="middle" font-size="22" fill="#F2EBDC" stroke="#2E2B20" stroke-width="3" stroke-opacity=".35" paint-order="stroke" stroke-linejoin="round" font-family="Noto Serif SC, Songti SC, SimSun, serif">止</text>
+              <text x="479" y="839" text-anchor="middle" font-size="22" fill="#F2EBDC" stroke="#2E2B20" stroke-width="3" stroke-opacity=".35" paint-order="stroke" stroke-linejoin="round" font-family="Noto Serif SC, Songti SC, SimSun, serif">观</text>
+            </g>
+            <circle id="wPulse" cx="455" cy="448" r="22" fill="none" stroke="#A33A2B" stroke-width="2" opacity="0"/>
+          </svg>
+        </figure>
+        <div class="walk-panel" id="wBreathNote" hidden>
+          <h3>调息 · 调身示意</h3>
+          <svg viewBox="0 0 360 170" role="img" aria-label="侧剖面示意：鼻吸口呼，舌抵上腭">
+            <path d="M116 30 Q138 12 168 20 Q190 28 198 46 Q204 60 212 70 L236 84 Q242 90 232 96 L230 104 Q234 110 226 114 Q222 128 208 136 L146 150 L116 140 Q106 84 116 30 Z"
+                  fill="#1B1C16" fill-opacity=".07" stroke="#1B1C16" stroke-opacity=".28" stroke-width="1.2"/>
+            <polygon points="176,86 228,102 224,114 172,126 174,96"
+                     fill="#FDFBF4" stroke="#1B1C16" stroke-opacity=".25" stroke-width="1"/>
+            <path d="M176 86 Q204 92 228 102" fill="none" stroke="#45463C" stroke-width="1.5" opacity=".7"/>
+            <path d="M176 124 Q190 104 206 94 L206 108 Q194 122 176 128 Z"
+                  fill="#A33A2B" fill-opacity=".18" stroke="#A33A2B" stroke-width="1.4"/>
+            <circle cx="206" cy="94" r="3" fill="#A33A2B"/>
+            <line x1="292" y1="76" x2="244" y2="82" stroke="#A33A2B" stroke-width="2" opacity=".9"/>
+            <polygon points="248,78 240,82 248,86" fill="#A33A2B"/>
+            <text x="298" y="80" font-size="15" fill="#A33A2B" font-family="Noto Serif SC, Songti SC, SimSun, serif">鼻吸</text>
+            <line x1="234" y1="112" x2="290" y2="116" stroke="#A33A2B" stroke-width="2" opacity=".9"/>
+            <polygon points="286,112 294,116 286,120" fill="#A33A2B"/>
+            <text x="298" y="122" font-size="15" fill="#A33A2B" font-family="Noto Serif SC, Songti SC, SimSun, serif">口呼</text>
+            <line x1="206" y1="94" x2="150" y2="58" stroke="#45463C" stroke-width="1.2" opacity=".6"/>
+            <text x="144" y="54" text-anchor="end" font-size="14" fill="#45463C" font-family="Noto Serif SC, Songti SC, SimSun, serif">舌抵上腭</text>
+          </svg>
+          <p>鼻吸口呼、舌抵上腭为后世静坐通用调身做法，端坐全程保持；《金华宗旨》此章只言“息即口鼻出入之息”，未立舌相口诀。本图仅作调身示意，不作解剖比例。</p>
+        </div>
+      </div>
+      <div class="walk-ctrl" role="tabpanel" aria-label="四阶讲解">
+        <div class="walk-steps" role="tablist" aria-label="四阶切换">
+          <button type="button" role="tab" aria-controls="walkPanel" class="walk-step on" data-w="0">01 · 垂帘定准</button>
+          <button type="button" role="tab" aria-controls="walkPanel" class="walk-step" data-w="1">02 · 系心缘中</button>
+          <button type="button" role="tab" aria-controls="walkPanel" class="walk-step" data-w="2">03 · 听息入细</button>
+          <button type="button" role="tab" aria-controls="walkPanel" class="walk-step" data-w="3">04 · 止观双运</button>
+        </div>
+        <p class="walk-state" id="walkState"><b>垂帘定准</b>两目下垂到恰好望见鼻端，定一次准则就放下。</p>
+        <p class="walk-quote" id="walkQuote">“惟垂帘得中，恰好望见鼻端，故取以为准。”</p>
+        <div class="walk-nav">
+          <button type="button" id="wPrev">上一阶</button>
+          <button type="button" id="wReplay">回放</button>
+          <button type="button" id="wNext">下一阶</button>
+        </div>
+      </div>
+    </div>
+    <p class="lid-note">静坐像为示意；标记按这张像的五官与躯干量得，不作穴位与解剖比例。光晕、耳郭环圈、声波、舌相剖面与止观循环均为示意，不代表真实解剖起伏；止观一阶无心身定点。</p>
   </div>
 
   <!-- 四阶 -->
@@ -1956,6 +2091,69 @@ function initOnboard(){
   if(!seen)obShow();
 }
 
+function initWalk(){
+  var w=[
+    {t:"垂帘定准",d:"两目下垂到恰好望见鼻端，定一次准则就放下。",q:"“惟垂帘得中，恰好望见鼻端，故取以为准。”"},
+    {t:"系心缘中",d:"心念系在两目中间、与眼珠齐平的方寸之域，若有若无，光自然透入。",q:"“系念两目中间，光自然透入，不必着意于中宫也。”"},
+    {t:"听息入细",d:"返听鼻端出入之息，不听其有声，只听其无声；息放轻放微，心随息细。",q:"“心细则息细，心一则动气也，息细则心细，气一则动心也。”"},
+    {t:"止观双运",d:"念起即觉，观其起处，了不可得，即复归止；止观交替，绵绵不绝，不守一处。",q:"“止而不观，名为有回而无光；观而不止，名为有光而无回。”"}
+  ];
+  var P=[{x:455,y:448},{x:455,y:437},{x:455,y:499},{x:455,y:831}];
+  var hot=[0,1,2,3].map(function(k){return document.getElementById('wHot'+k);});
+  var ear=document.getElementById('wEar');
+  var note=document.getElementById('wBreathNote');
+  var comet=document.getElementById('wComet');
+  var pulse=document.getElementById('wPulse');
+  var state=document.getElementById('walkState'),quote=document.getElementById('walkQuote');
+  var btns=Array.prototype.slice.call(document.querySelectorAll('.walk-step'));
+  var i=0,timer=null,reduced=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function placeComet(k){comet.style.transform='translate('+P[k].x+'px,'+P[k].y+'px)';}
+  function render(){
+    var sd=w[i];
+    state.innerHTML='<b>'+sd.t+'</b>'+sd.d;
+    quote.textContent=sd.q;
+    btns.forEach(function(b,k){b.classList.toggle('on',k===i);b.setAttribute('aria-pressed',k===i?'true':'false');b.setAttribute('aria-selected',k===i?'true':'false');});
+    hot.forEach(function(h,k){h.classList.toggle('dim',k!==i);});
+    ear.classList.toggle('dim', i!==2);
+    note.hidden = i!==2;
+    if(i===3){
+      pulse.style.opacity='0';
+    }else{
+      pulse.setAttribute('cx',P[i].x);pulse.setAttribute('cy',P[i].y);
+      pulse.style.opacity='.85';
+    }
+  }
+  function go(k){
+    var prev=i; i=(k+w.length)%w.length;
+    render();
+    // 光点沿中轴游走：04 止观无心身定点，不落光点
+    if(i!==3){
+      comet.classList.add('on');
+      placeComet(prev);
+      void comet.getBoundingClientRect();
+      placeComet(i);
+      clearTimeout(go._t);
+      go._t=setTimeout(function(){comet.classList.remove('on');}, reduced?0:800);
+    }else{
+      comet.classList.remove('on');
+      clearTimeout(go._t);
+    }
+    restart();
+  }
+  function restart(){
+    clearTimeout(timer);
+    if(!reduced)timer=setTimeout(function(){go(i+1);},3800);
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){go(+b.dataset.w);});});
+  var p=document.getElementById('wPrev'),n=document.getElementById('wNext'),r=document.getElementById('wReplay');
+  if(p)p.addEventListener('click',function(){go(i-1);});
+  if(n)n.addEventListener('click',function(){go(i+1);});
+  if(r)r.addEventListener('click',function(){go(0);});
+  placeComet(0);
+  render();restart();
+}
+
 /* ===== 启动 ===== */
 buildChapNav();
 buildSealwall();
@@ -1965,6 +2163,7 @@ go();
 initLid();
 initDemoTabs();
 initYi();
+initWalk();
 initDaily();
 initOnboard();
 window.addEventListener('hashchange',go);
