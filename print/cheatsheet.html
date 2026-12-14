@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>太乙金华宗旨 · 回光实操速查（A4 打印版）</title>
+<meta name="description" content="《太乙金华宗旨》回光实操浓缩打印版：四阶要点、一坐七步、两病对治、判准、时间预算、出偏处理。A4 两页，只留要点与步骤。">
+<style>
+:root{
+  --ink:#1B1C16; --ink-2:#45463C; --ink-3:#7C7B6C;
+  --rule:#C6C0AE; --hair:#DED9C9; --cin:#A33A2B; --deep:#7E2A20;
+  --serif:"Noto Serif CJK SC","Source Han Serif SC","Noto Serif SC","Songti SC",SimSun,serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:#E5E2D6;color:var(--ink);
+  font-family:var(--serif);font-size:10pt;line-height:1.6;
+  -webkit-print-color-adjust:exact;print-color-adjust:exact;
+}
+.sheet{
+  width:210mm;margin:8mm auto;background:#fff;
+  padding:13mm 15mm 10mm;display:flex;flex-direction:column;
+  box-shadow:0 2px 14px rgba(0,0,0,.18);min-height:290mm;
+}
+/* 页眉 */
+.hd{display:flex;align-items:flex-end;gap:9px;padding-bottom:5px;border-bottom:1.6px solid var(--ink)}
+.seal{
+  width:21px;height:21px;flex:0 0 auto;background:var(--cin);color:#F7F3E6;
+  display:grid;place-items:center;font-size:8.5px;line-height:1.02;letter-spacing:.04em;
+  writing-mode:vertical-rl;box-shadow:inset 0 0 0 1.4px rgba(247,243,230,.45);
+}
+.hd h1{font-size:15pt;font-weight:700;letter-spacing:.1em;margin:0;line-height:1.15}
+.hd .sub{font-size:8pt;color:var(--ink-3);letter-spacing:.07em;margin-left:auto;text-align:right;line-height:1.5}
+/* 区块 */
+.sec{margin:7mm 0 0}
+.sec.first{margin-top:5mm}
+.sec h2{
+  font-size:8.4pt;font-weight:600;letter-spacing:.2em;color:var(--ink-2);
+  margin:0 0 4px;display:flex;align-items:baseline;gap:7px;
+}
+.sec h2::before{content:"";width:15px;height:1px;background:var(--cin);flex:0 0 auto;align-self:center}
+.sec h2 em{font-style:normal;color:var(--ink-3);letter-spacing:.05em;font-weight:400;font-size:7.6pt}
+/* 总纲 */
+.thesis{border-left:2px solid var(--cin);padding-left:9px;margin:0}
+.thesis p{margin:0;font-size:10pt;line-height:1.65;color:var(--deep)}
+.thesis .note{font-size:8.2pt;color:var(--ink-3);margin-top:2px;letter-spacing:.02em}
+.kernel{margin:3.5mm 0 0;padding:4px 8px;border:1px solid var(--hair);font-size:9pt;color:var(--ink-2)}
+.kernel b{color:var(--cin);font-weight:600}
+/* 表格 */
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-size:7.5pt;font-weight:600;letter-spacing:.12em;color:var(--ink-3);padding:0 5px 3px;border-bottom:1px solid var(--rule)}
+td{padding:6.5px 6px 5.5px;border-bottom:1px solid var(--hair);vertical-align:top}
+tr:last-child td{border-bottom:1px solid var(--rule)}
+.lad{font-size:9.1pt;line-height:1.58}
+.lad td.n{width:13%}
+.lad td.n b{display:block;font-size:7.2pt;color:var(--cin);letter-spacing:.1em;font-weight:600}
+.lad td.n strong{font-size:10pt;font-weight:700;letter-spacing:.05em;white-space:nowrap}
+.lad td.do{width:36%;padding-right:8px}
+.lad td.ok{width:26%;color:var(--ink-2);border-left:1px solid var(--hair);padding-left:8px}
+.lad td.bad{width:25%;color:var(--ink-3);border-left:1px solid var(--hair);padding-left:8px}
+.lad b{font-weight:600;color:var(--ink)}
+.lad .k{color:var(--deep);font-weight:600}
+.q{display:block;margin-top:3px;font-size:7.7pt;line-height:1.45;color:var(--deep);opacity:.9}
+.q::before{content:"原文 ";color:var(--ink-3);opacity:.9}
+.tag{
+  display:inline-block;font-size:7pt;letter-spacing:.08em;color:var(--cin);
+  border:1px solid rgba(163,58,43,.4);padding:0 3px;margin-right:4px;line-height:1.5;
+}
+/* 七步 */
+.steps{font-size:9.3pt}
+.step{display:grid;grid-template-columns:16mm 52mm 1fr 13mm;gap:5px;padding:5px 0;border-bottom:1px solid var(--hair);align-items:baseline}
+.step:last-child{border-bottom:0}
+.step .no{font-size:7.6pt;color:var(--ink-3);letter-spacing:.08em;white-space:nowrap}
+.step .no b{font-size:9.4pt;color:var(--cin);letter-spacing:0;margin-right:4px;font-weight:600}
+.step .t{font-weight:600;white-space:nowrap}
+.step .d{color:var(--ink-2)}
+.step .m{font-size:7.8pt;color:var(--ink-3);text-align:right;white-space:nowrap}
+/* 两病 */
+.sick{font-size:8.6pt;line-height:1.5}
+.sick td.n{width:11%;font-weight:700;font-size:10pt;letter-spacing:.05em;color:var(--cin)}
+.sick td.n span{display:block;font-size:7.2pt;color:var(--ink-3);font-weight:400;letter-spacing:.03em}
+.sick td.w{width:31%;color:var(--ink-2)}
+.sick td.c{width:49%;color:var(--ink-2)}
+.sick td.s{width:9%;font-size:7.2pt;color:var(--ink-3);text-align:right;white-space:nowrap}
+.sick b{font-weight:600;color:var(--ink)}
+/* 双栏条目 */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:0 8mm}
+.item{border-top:1px solid var(--hair);padding:3.5px 0}
+.duo .item:nth-child(1),.duo .item:nth-child(2){border-top:0;padding-top:1px}
+.item h3{margin:0 0 1px;font-size:8.5pt;font-weight:600;letter-spacing:.05em}
+.item h3 i{font-style:normal;color:var(--cin);font-size:7.4pt;letter-spacing:.08em;margin-right:4px}
+.item p{margin:0;font-size:8.4pt;line-height:1.5;color:var(--ink-2)}
+.item p.q2{color:var(--deep);font-size:7.9pt;margin-top:1px}
+/* 预算 */
+.bud{font-size:8.7pt}
+.bud td{padding:3px 5px;border-bottom:1px solid var(--hair)}
+.bud tr:last-child td{border-bottom:0}
+.bud td:nth-child(1){width:16%;font-weight:600;white-space:nowrap}
+.bud td:nth-child(2){width:16%;color:var(--deep);white-space:nowrap}
+.bud td:nth-child(3){color:var(--ink-2)}
+/* 记录格 */
+.log{font-size:8.6pt;width:100%}
+.log th{font-size:7.3pt;letter-spacing:.1em;padding:0 4px 2px}
+.log th:first-child{width:15%}
+.log th:nth-child(2){width:15%}
+.log th:nth-child(3){width:22%}
+.log td{border-bottom:1px solid var(--hair);height:5.0mm;padding:0 4px}
+.log td:first-child{border-right:1px solid var(--hair)}
+.log td:nth-child(2){border-right:1px solid var(--hair)}
+.log td:nth-child(3){border-right:1px solid var(--hair)}
+.log tr:last-child td{border-bottom:1px solid var(--rule)}
+/* 出偏 */
+.slip{font-size:8.5pt;line-height:1.62;color:var(--ink-2);border-top:1px solid var(--hair);padding-top:4px}
+.slip b{color:var(--ink);font-weight:600}
+/* 页脚 */
+.ft{margin-top:auto;padding-top:4mm;font-size:7.3pt;color:var(--ink-3);line-height:1.6}
+.ft .row{display:flex;justify-content:space-between;gap:8mm;border-top:1px solid var(--hair);padding-top:3px}
+.ft .row+.row{border-top:0;padding-top:1px}
+.ft span:last-child{white-space:nowrap}
+.ft a{border-bottom:1px solid var(--rule)}
+/* 打印 */
+@page{size:A4;margin:0}
+@media print{
+  body{background:#fff}
+  .sheet{margin:0;box-shadow:none;width:auto;height:297mm;min-height:297mm;padding:13mm 15mm 10mm;
+         break-after:page;page-break-after:always}
+  .sheet:last-child{break-after:auto;page-break-after:auto}
+  .sec,table,.step,.item,.slip{break-inside:avoid;page-break-inside:avoid}
+  tr{break-inside:avoid;page-break-inside:avoid}
+  thead{display:table-header-group}
+}
+@media screen and (max-width:820px){
+  .sheet{width:auto;margin:6mm;padding:8mm 6mm;min-height:0}
+  .duo{grid-template-columns:1fr}
+  .step{grid-template-columns:17mm 1fr;row-gap:1px}
+  .step .m{grid-column:2;text-align:left}
+  .step .t{white-space:normal}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ 第 1 页 ============ -->
+<section class="sheet">
+  <header class="hd">
+    <div class="seal">回光</div>
+    <h1>回光实操 · 速查</h1>
+    <div class="sub">《太乙金华宗旨》四阶要点与一坐步骤<br>A4 打印版 · 第一页</div>
+  </header>
+
+  <div class="sec first">
+    <h2>总纲 <em>第三章</em></h2>
+    <blockquote class="thesis">
+      <p>“回者，止也；光者，观也。止而不观，名为有回而无光；观而不止，名为有光而无回。”</p>
+      <p class="note">全书只教一个动作：把向外走的神识，掉头收回来。</p>
+    </blockquote>
+    <p class="kernel">四阶就是把这句话拆成四步：先定一个<b>尺度</b>（眼），再落一个<b>位置</b>（心），再收一条<b>呼吸</b>（息），最后处理<b>念头</b>（念）。</p>
+  </div>
+
+  <div class="sec">
+    <h2>四阶 · 做法与判准 <em>照着做，不必解释</em></h2>
+    <table class="lad">
+      <thead><tr><th>阶</th><th>怎么做</th><th>做对的样子</th><th>做错的样</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="n"><b>01</b><strong>垂帘定准</strong></td>
+          <td class="do">端身正坐，两目下垂，垂到<b>恰好望得见鼻尖</b>为止。举眼一视，定下准则，随即放下，整坐不再调。
+            <span class="q">“看鼻端，只于最初入静处举眼一视，定个准则便放下。”（第三章）</span></td>
+          <td class="ok">视野落在鼻端一带，眼睛不费力；之后不再回头检查帘开得对不对。像泥匠挂一次线，就照线往上砌。</td>
+          <td class="bad"><span class="tag">三病</span>把“看鼻端”做成“守鼻端”；大开眼追光景；全闭眼闷坐。前为散乱，后二为昏沉。</td>
+        </tr>
+        <tr>
+          <td class="n"><b>02</b><strong>系心缘中</strong></td>
+          <td class="do">心念系在<b>两目中间、与眼珠齐平</b>那一处（山根方寸之域），若有若无。
+            <span class="q">“不必言头中，但于两目中间齐平处系念便了……缘者，缘此为端倪，非有定着也。”（第三章）</span></td>
+          <td class="ok">似有似无地“缘”着它，如借一根藤条进门，进门后藤条不必攥紧；落在方寸之内都算对。</td>
+          <td class="bad"><span class="tag">两忌</span>把眉心当钉子死守；眼看鼻端、心又跑中宫，一上一下来回折腾（原书斥为“认指为月”）。</td>
+        </tr>
+        <tr>
+          <td class="n"><b>03</b><strong>听息入细</strong></td>
+          <td class="do">放下眼睛，改听呼吸：<b>不听其有声，只听其无声</b>。一有声就是粗，耐心放轻放微，愈微愈静。调身：鼻吸口呼、舌抵上腭，端坐全程保持。
+            <span class="q">“听惟听其无声也……久之，忽然微者遽断，此则真息现前。”（第四章）</span></td>
+          <td class="ok">呼吸越来越淡，心跟着细下去；全程不控制呼吸，只是“照听”。</td>
+          <td class="bad"><span class="tag">四忌</span>刻意深呼吸；数息数到紧张；憋气求静；把“听无声”做成竖着耳朵找声音。</td>
+        </tr>
+        <tr>
+          <td class="n"><b>04</b><strong>止观双运</strong></td>
+          <td class="do">念起时反问：此念在何处、从何起、从何灭？反复推穷到<b>了不可得</b>；见过即散，仍归于止。止了又观，观了又止，不设次数。
+            <span class="q">“止而不观，名为有回而无光；观而不止，名为有光而无回。”（第三章）</span></td>
+          <td class="ok">念一起就知道，知道之后它自己散掉；不必用力消灭它。</td>
+          <td class="bad"><span class="tag">三忌</span>压念（越压越起）；随念（跟着想下去）；把“观”做成推理分析，一想半小时。</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="sec">
+    <h2>一坐七步 <em>从落座到收功，按顺序走完</em></h2>
+    <div class="steps">
+      <div class="step"><div class="no"><b>1</b>调身</div><div class="t">脊背自然竖直，不挺不塌</div><div class="d">两手交叠或覆膝；先松肩，三口呼气。</div><div class="m">1–2 分</div></div>
+      <div class="step"><div class="no"><b>2</b>垂帘</div><div class="t">下视至望见鼻尖</div><div class="d">定一次准则即放下，此后不再调整。</div><div class="m">一瞬</div></div>
+      <div class="step"><div class="no"><b>3</b>缘中</div><div class="t">两目中间、与眼珠齐平</div><div class="d">若有若无，落在方寸之内，不钉死。</div><div class="m">随坐</div></div>
+      <div class="step"><div class="no"><b>4</b>听息</div><div class="t">听其无声，愈放愈微</div><div class="d">昏沉时提一提精神，散乱时收一收。</div><div class="m">主段</div></div>
+      <div class="step"><div class="no"><b>5</b>止观</div><div class="t">念起即观其起处</div><div class="d">了不可得，即仍归止；交替，不设次数。</div><div class="m">交替</div></div>
+      <div class="step"><div class="no"><b>6</b>收功</div><div class="t">不急着睁眼</div><div class="d">先动指腕、搓手、覆眼，再缓缓开目；起身缓行数十步。</div><div class="m">约 3 分</div></div>
+      <div class="step"><div class="no"><b>7</b>记一笔</div><div class="t">只记三样</div><div class="d">坐多久；散乱还是昏沉；有无一处清明。不评好坏。</div><div class="m">1 分</div></div>
+    </div>
+  </div>
+
+  <footer class="ft">
+    <div class="row"><span>原文一字不改；本页只摘操作要点，义理、异文与校勘见站内。</span><span>第 1／2 页</span></div>
+  </footer>
+</section>
+
+<!-- ============ 第 2 页 ============ -->
+<section class="sheet">
+  <header class="hd">
+    <div class="seal">回光</div>
+    <h1>回光实操 · 速查</h1>
+    <div class="sub">两病对治 · 判准 · 时间与出偏<br>A4 打印版 · 第二页</div>
+  </header>
+
+  <div class="sec first">
+    <h2>初学两病 · 分别处置 <em>先认病，再用药</em></h2>
+    <table class="sick">
+      <thead><tr><th>病</th><th>是什么</th><th>怎么处置</th><th>出处</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="n">昏沉<span>难医</span></td>
+          <td class="w">神未清，纯阴用事、魄当家。<b>“散乱尚有魂在，至昏沉则纯阴为主矣。”</b>人常不自知。</td>
+          <td class="c">唯一治法：调息——把呼吸放到听不见，细则清、粗则浊。实在困就<b>即起散步，神清再坐</b>，不硬撑。</td>
+          <td class="s">第四章</td>
+        </tr>
+        <tr>
+          <td class="n">散乱<span>可治</span></td>
+          <td class="w">神驰。<b>“若不静坐时，虽有散乱，亦不自知；既知散乱，即是却散乱之机也。”</b></td>
+          <td class="c">知道自己散乱，本身就是对治开始。不压念头，改做正观：此念从何起、向何灭，推到了不可得。</td>
+          <td class="s">第三章<br>第四章</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="sec">
+    <h2>判准与验相 <em>对错在此分，不在感觉好坏</em></h2>
+    <div class="duo">
+      <div class="item">
+        <h3><i>一</i>真息现前</h3>
+        <p>呼吸细到极处忽然断掉，是“微者遽断”——自然断，不是憋住的断。断了也不追，照旧听。</p>
+      </div>
+      <div class="item">
+        <h3><i>二</i>见光见景</h3>
+        <p>只记下时间与种类，不追、不喜、不惧，照旧坐。</p>
+        <p class="q2">“若见为光，而有意著之，即落意识，非性光也。”（第十章）</p>
+      </div>
+      <div class="item">
+        <h3><i>三</i>守眉心出偏</h3>
+        <p>额紧、眼胀、太阳穴跳：立刻松开，把心放回“缘”，或干脆改做听息。原书未教人守眉心。</p>
+      </div>
+      <div class="item">
+        <h3><i>四</i>得力之验</h3>
+        <p>可验的进展只有两件：昏沉散乱变少；日用应事时能返照。光景、境界不作成绩单。</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>四件不做 <em>省掉一大半弯路</em></h2>
+    <div class="duo">
+      <div class="item"><h3><i>一</i>不在身上搬运</h3><p>“周天非以气作主，以心到为妙诀”；“药非有形之物，此性光也……并无采法，言采者大谬矣”。（第十二章）</p></div>
+      <div class="item"><h3><i>二</i>不把观做成想</h3><p>观是看念的起处，不是分析念头的内容；一想半小时，已经随念走了。</p></div>
+      <div class="item"><h3><i>三</i>不求时长</h3><p>“宁可短而不断，不可长而常断。”另：“回光循循然行去，不要废弃正业。”（第七章）</p></div>
+      <div class="item"><h3><i>四</i>不硬熬姿势</h3><p>“回光之法，原通行住坐卧，只要自得机窍。”（第十章）坐椅子亦可；痛起来就是散乱。</p></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>时间预算 <em>宁可短而不断</em></h2>
+    <table class="bud">
+      <tbody>
+        <tr><td>第一月</td><td>10–15 分</td><td>只练垂帘与听息，不求静。</td></tr>
+        <tr><td>第二月</td><td>20–30 分</td><td>加入止观，开始记散乱与昏沉。</td></tr>
+        <tr><td>稳定后</td><td>30–45 分</td><td>清晨一炷香最妙；午后人事多扰，易落昏沉。</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="sec">
+    <h2>出偏处理 <em>先停，再查</em></h2>
+    <p class="slip">
+      <b>头晕、憋气、心口发紧</b>：立刻睁眼、起身、开窗、缓走。多是憋气或过分用力。<br>
+      <b>昏沉欲睡</b>：不硬坐，起来散步，神清再坐。<br>
+      <b>见光见景而心动</b>：只记“何时、何种”，不追不喜不惧，继续照旧。<br>
+      <b>连续失眠、情绪波动明显</b>：先停，回到日常作息；有基础疾病者请就医。
+    </p>
+  </div>
+
+
+  <div class="sec">
+    <h2>两周记录 <em>只记三样，不评好坏</em></h2>
+    <table class="log">
+      <thead><tr><th>日</th><th>坐了多久</th><th>散乱／昏沉</th><th>一处清明</th></tr></thead>
+      <tbody>
+        <tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <footer class="ft">
+    <div class="row"><span>底本与引文：本书十三章，原文一字不改。本页为操作摘录，不作义理与校勘依据，也不构成医疗建议。</span><span>第 2／2 页</span></div>
+    <div class="row"><span>chengyi-mountain.github.io/taiyi-jinhua · 澄一 编 · 另有 <a href="cheatsheet.pdf">PDF</a> 可直接打印</span><span>2026-12 · A4 双面</span></div>
+  </footer>
+</section>
+
+</body>
+</html>
