@@ -33,7 +33,7 @@ body{
 .hd h1{font-size:15pt;font-weight:700;letter-spacing:.1em;margin:0;line-height:1.15}
 .hd .sub{font-size:8pt;color:var(--ink-3);letter-spacing:.07em;margin-left:auto;text-align:right;line-height:1.5}
 /* 区块 */
-.sec{margin:7mm 0 0}
+.sec{margin:5.5mm 0 0}
 .sec.first{margin-top:5mm}
 .sec h2{
   font-size:8.4pt;font-weight:600;letter-spacing:.2em;color:var(--ink-2);
@@ -47,12 +47,18 @@ body{
 .thesis .note{font-size:8.2pt;color:var(--ink-3);margin-top:2px;letter-spacing:.02em}
 .kernel{margin:3.5mm 0 0;padding:4px 8px;border:1px solid var(--hair);font-size:9pt;color:var(--ink-2)}
 .kernel b{color:var(--cin);font-weight:600}
+/* 垂帘示意图 */
+.hero{display:grid;grid-template-columns:1fr 58mm;gap:6mm;align-items:start}
+.lidfig{margin:0}
+.lidfig svg{display:block;width:100%;height:auto}
+.lidfig figcaption{font-size:7.1pt;line-height:1.5;color:var(--ink-3);margin-top:2px;letter-spacing:.02em}
+.lidfig figcaption b{color:var(--ink-2);font-weight:600}
 /* 表格 */
 table{width:100%;border-collapse:collapse}
 th{text-align:left;font-size:7.5pt;font-weight:600;letter-spacing:.12em;color:var(--ink-3);padding:0 5px 3px;border-bottom:1px solid var(--rule)}
-td{padding:6.5px 6px 5.5px;border-bottom:1px solid var(--hair);vertical-align:top}
+td{padding:5px 6px 4.5px;border-bottom:1px solid var(--hair);vertical-align:top}
 tr:last-child td{border-bottom:1px solid var(--rule)}
-.lad{font-size:9.1pt;line-height:1.58}
+.lad{font-size:9pt;line-height:1.5}
 .lad td.n{width:13%}
 .lad td.n b{display:block;font-size:7.2pt;color:var(--cin);letter-spacing:.1em;font-weight:600}
 .lad td.n strong{font-size:10pt;font-weight:700;letter-spacing:.05em;white-space:nowrap}
@@ -68,8 +74,8 @@ tr:last-child td{border-bottom:1px solid var(--rule)}
   border:1px solid rgba(163,58,43,.4);padding:0 3px;margin-right:4px;line-height:1.5;
 }
 /* 七步 */
-.steps{font-size:9.3pt}
-.step{display:grid;grid-template-columns:16mm 52mm 1fr 13mm;gap:5px;padding:5px 0;border-bottom:1px solid var(--hair);align-items:baseline}
+.steps{font-size:9.1pt}
+.step{display:grid;grid-template-columns:16mm 52mm 1fr 13mm;gap:5px;padding:4px 0;border-bottom:1px solid var(--hair);align-items:baseline}
 .step:last-child{border-bottom:0}
 .step .no{font-size:7.6pt;color:var(--ink-3);letter-spacing:.08em;white-space:nowrap}
 .step .no b{font-size:9.4pt;color:var(--cin);letter-spacing:0;margin-right:4px;font-weight:600}
@@ -151,11 +157,45 @@ tr:last-child td{border-bottom:1px solid var(--rule)}
 
   <div class="sec first">
     <h2>总纲 <em>第三章</em></h2>
-    <blockquote class="thesis">
-      <p>“回者，止也；光者，观也。止而不观，名为有回而无光；观而不止，名为有光而无回。”</p>
-      <p class="note">全书只教一个动作：把向外走的神识，掉头收回来。</p>
-    </blockquote>
-    <p class="kernel">四阶就是把这句话拆成四步：先定一个<b>尺度</b>（眼），再落一个<b>位置</b>（心），再收一条<b>呼吸</b>（息），最后处理<b>念头</b>（念）。</p>
+    <div class="hero">
+      <div>
+        <blockquote class="thesis">
+          <p>“回者，止也；光者，观也。止而不观，名为有回而无光；观而不止，名为有光而无回。”</p>
+          <p class="note">全书只教一个动作：把向外走的神识，掉头收回来。</p>
+        </blockquote>
+        <p class="kernel">四阶就是把这句话拆成四步：先定一个<b>尺度</b>（眼），再落一个<b>位置</b>（心），再收一条<b>呼吸</b>（息），最后处理<b>念头</b>（念）。</p>
+      </div>
+      <figure class="lidfig">
+        <svg viewBox="110 42 195 190" role="img" aria-label="垂帘侧视剖面：上睑半垂，视线恰好落在鼻端">
+<defs><clipPath id="plLidClip"><path id="plLidClipPath" d="M145 118 Q170 109.9 195 118 Q170 135 145 118"></path></clipPath></defs>
+<!-- 侧脸剪影：额头 → 山根 → 鼻梁 → 鼻尖 → 鼻底 → 上唇 → 下巴 -->
+<path d="M-40 -40 L150 48 C178 54 197 74 203 94 C202 102 201 106 202 112
+C210 128 226 150 236 162 C243 168 249 171 253 168
+C250 176 244 179 238 178 C234 184 232 190 233 196
+C233 204 231 210 224 214 C210 220 170 224 110 226 L-40 240 Z" fill="#1B1C16" fill-opacity=".07"></path>
+<!-- 脸的正面轮廓 -->
+<path d="M203 94 C202 102 201 106 202 112 C210 128 226 150 236 162
+C243 168 249 171 253 168 C250 176 244 179 238 178" fill="none" stroke="#1B1C16" stroke-width="1.2" opacity=".3"></path>
+<!-- 眉 -->
+<path d="M156 96 C168 90 183 90 193 97" fill="none" stroke="#1B1C16" stroke-width="1" opacity=".22"></path>
+<!-- 眼 -->
+<path d="M145 118 Q170 101 195 118 Q170 135 145 118" fill="#FBF8EE"></path>
+<g clip-path="url(#plLidClip)"><circle cx="172" cy="117" r="11.5" fill="#1B1C16" opacity=".8"></circle></g>
+<path d="M145 118 Q170 135 195 118" fill="none" stroke="#1B1C16" stroke-width="1" opacity=".32"></path>
+<!-- 睑缝的淡墨 -->
+<path id="plLidFill" d="M145 118 Q170 109.9 195 118 Q170 135 145 118" fill="#1B1C16" opacity=".045"></path>
+<!-- 视线 -->
+<polygon id="plLidBeam" points="172,117 257.1,156.9 248.0,172.4" fill="#A33A2B" opacity=".12"></polygon>
+<line id="plLidRay" x1="172" y1="117" x2="252.9" y2="164.8" stroke="#A33A2B" stroke-width="1.3" stroke-dasharray="5 4" opacity=".8"></line>
+<!-- 帘：上睑 -->
+<path id="plLidCurtain" d="M145 118 Q170 109.9 195 118" fill="none" stroke="#1B1C16" stroke-width="2.2"></path>
+<text x="138" y="112" text-anchor="end" font-size="9" fill="#7C7B6C" font-family="serif">帘</text>
+<circle id="plLidNose" cx="253" cy="168" r="5.4" fill="none" stroke="#A33A2B" stroke-width="1.5" opacity="0.95"></circle>
+<text x="252" y="190" text-anchor="middle" font-size="9" fill="#7C7B6C" font-family="serif">鼻端</text>
+</svg>
+        <figcaption><b>垂帘侧视示意</b>：上睑半垂，视线恰好落到鼻端。大开则视远而不见鼻，太闭则眼合亦不见鼻。（第三章）</figcaption>
+      </figure>
+    </div>
   </div>
 
   <div class="sec">
