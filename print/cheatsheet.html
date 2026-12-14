@@ -48,11 +48,17 @@ body{
 .kernel{margin:3.5mm 0 0;padding:4px 8px;border:1px solid var(--hair);font-size:9pt;color:var(--ink-2)}
 .kernel b{color:var(--cin);font-weight:600}
 /* 垂帘示意图 */
-.hero{display:grid;grid-template-columns:1fr 58mm;gap:6mm;align-items:start}
-.lidfig{margin:0}
+.hero{display:grid;grid-template-columns:1fr 48mm 46mm;gap:4.5mm;align-items:start}
+.lidfig{margin:0;align-self:end}
 .lidfig svg{display:block;width:100%;height:auto}
 .lidfig figcaption{font-size:7.1pt;line-height:1.5;color:var(--ink-3);margin-top:2px;letter-spacing:.02em}
 .lidfig figcaption b{color:var(--ink-2);font-weight:600}
+.yifig{margin:0;align-self:end}
+.yishot{position:relative}
+.yishot img{display:block;width:100%;height:auto;border:1px solid var(--hair)}
+.yishot svg{position:absolute;left:0;top:0;width:100%;height:100%}
+.yifig figcaption{font-size:7.1pt;line-height:1.5;color:var(--ink-3);margin-top:2px;letter-spacing:.02em}
+.yifig figcaption b{color:var(--ink-2);font-weight:600}
 /* 表格 */
 table{width:100%;border-collapse:collapse}
 th{text-align:left;font-size:7.5pt;font-weight:600;letter-spacing:.12em;color:var(--ink-3);padding:0 5px 3px;border-bottom:1px solid var(--rule)}
@@ -194,6 +200,26 @@ C243 168 249 171 253 168 C250 176 244 179 238 178" fill="none" stroke="#1B1C16" 
 <text x="252" y="190" text-anchor="middle" font-size="9" fill="#7C7B6C" font-family="serif">鼻端</text>
 </svg>
         <figcaption><b>垂帘侧视示意</b>：上睑半垂，视线恰好落到鼻端。大开则视远而不见鼻，太闭则眼合亦不见鼻。（第三章）</figcaption>
+      </figure>
+      <figure class="yifig">
+        <div class="yishot">
+          <img src="../assets/yuanzhong-head.jpg" alt="三维塑像面部正面：面中轴、与眼珠齐平的横线、眉心、方寸之域">
+          <svg viewBox="200 270 600 370" role="img" aria-label="缘中示意：两目中间、与眼珠齐平那一处的方寸之域">
+            <g fill="none" stroke="#3E3A2E" stroke-width="1.6" stroke-dasharray="7 8" opacity=".55">
+              <line x1="505" y1="276" x2="505" y2="634"></line>
+              <line x1="206" y1="450" x2="794" y2="450"></line>
+            </g>
+            <rect x="467" y="412" width="76" height="76" fill="#A33A2B" fill-opacity=".10"
+                  stroke="#A33A2B" stroke-width="2.8" stroke-dasharray="8 5"></rect>
+            <circle cx="505" cy="396" r="10" fill="none" stroke="#F7F3E6" stroke-width="3.4" opacity=".85"></circle>
+            <circle cx="505" cy="396" r="7" fill="none" stroke="#2E2B20" stroke-width="2.4"></circle>
+            <g font-family="serif" font-size="20" fill="#332F24" stroke="#F7F3E6" stroke-width="4.5" paint-order="stroke" stroke-linejoin="round">
+              <text x="505" y="369" text-anchor="middle">眉心</text>
+              <text x="505" y="578" text-anchor="middle" fill="#A33A2B">方寸</text>
+            </g>
+          </svg>
+        </div>
+        <figcaption><b>系心缘中</b>：方寸之域在两目中间、与眼珠齐平那一处。眉心只是过路，不是落点。</figcaption>
       </figure>
     </div>
   </div>
